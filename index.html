@@ -3,25 +3,48 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IkhifaHub</titl<style>
-* {
-  box-sizing: border-box;
-  }
-  body {
-    margin: 0;
-      background: #090d18;
+<title>IkhifaHub</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+    font-family: Arial, sans-serif;
+      background: #10111b;
         color: white;
-          font-family: Arial, sans-serif;
-            display: grid;
-              place-items: center;
-                min-height: 100vh;
-                }
-                .container {
-                  width: 90%;
-                    max-width: 420px;
-                      background: #151c2d;
-                        padding: 30px;
-                          border-radius: 18px;
+        }
+        header {
+          background: #191b2c;
+            padding: 20px;
+              text-align: center;
+                font-size: 25px;
+                  font-weight: bold;
+                    color: #8b7cff;
+                    }
+                    main {
+                      max-width: 650px;
+                        margin: 30px auto;
+                          padding: 15px;
+                          }
+                          #messages {
+                            height: 400px;
+                              overflow-y: auto;
+                                background: #191b2c;
+                                  border-radius: 12px;
+                                    padding: 15px;
+                                    }
+                                    .message {
+                                      background: #292b40;
+                                        padding: 12px;
+                                          border-radius: 10px;
+                                            margin-bottom: 10px;
+                                              overflow-wrap: anywhere;
+                                              }
+                                              input, button {
+                                                padding: 14px;
+                                                  border: none;
+                                                    border-radius: 8px;
+                                                      margin-top: 10px;
+                                                      }
                             text-align: center;
                             }
                             h1 {
